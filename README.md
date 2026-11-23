@@ -11,16 +11,19 @@
 
 ---
 
-### Dream
+### Contact me
+email: bu_g_roup@qq.com
+wechat : l_m_RaM
 
-找份一个月7k的工作早十晚六双休天天躺着吃着拼好饭等死
+
 ### What I Build
 
-🔧 **[Constat](https://github.com/operMaR/Constat_AI)** — 独立编排引擎，让 AI Agent 在 merge 之前先拿出证据。隔离沙箱门禁、失败即闭锁、零 token 验证循环。已发布 [PyPI](https://pypi.org/project/constat-engine/)。
+🔧 **[Ram-admin](https://github.com/RaM-bugourp/ram-admin)** — A free, open-source lightweight admin system combining user permissions, operation audit, and account security.
 
-🤖 **[DBrepo](https://github.com/operMaR/DBrepo)** — 破甲，逆向，工作流，Harness工程研究记录&仓库
+🤖 **[DBrepo](https://github.com/operMaR/DBrepo)** — Research Notes & Repository on Armor Penetration, Reverse Engineering, Workflows, and Harness Engineering
 
-🪦 **[外卖公墓](https://ripmyfood.fun/)** — 每一份逝去的外卖，都值得一块墓碑。React + Supabase + 高德地图 PWA。
+🪦 **[DSH-codinput](https://github.com/RaM-bugourp/DSH-Codinput)** —  A third-party WebUI plugin for DeepSeek Harness (DSH). Its core function is to replace the chat input box with a code-editor-style input panel
+
 
 
 ### Tech Stack
