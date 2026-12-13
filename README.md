@@ -21,7 +21,8 @@ wechat : l_m_RaM
 🔧 **[Ram-admin](https://github.com/RaM-bugourp/ram-admin)** — A free, open-source lightweight admin system combining user permissions, operation audit, and account security.
 
 🤖 **[Zone-Harness-Grid](https://github.com/RaM-bugourp/Zone-Harness-Grid)** — For personal use by RaM，A cold-start framework template built on Harness engineering conventions.
-🪦 **[DSH-codinput](https://github.com/RaM-bugourp/DSH-Codinput)** — 【Co-author】 A third-party WebUI plugin for DeepSeek Harness (DSH). Its core function is to replace the chat input box with a code-editor-style input panel
+
+🐋 **[DSH-codinput](https://github.com/RaM-bugourp/DSH-Codinput)** — 【Co-author】 A third-party WebUI plugin for DeepSeek Harness (DSH). Its core function is to replace the chat input box with a code-editor-style input panel
 
 
 
